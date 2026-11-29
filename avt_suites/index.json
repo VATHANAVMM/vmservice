@@ -95,13 +95,13 @@
     },
     {
       "package": "com.avt.home",
-      "file": "avt-widget-1.0.37.apk",
+      "file": "avt-widget-1.0.38.apk",
       "label": "Widget",
-      "versionName": "1.0.37",
-      "versionCode": 38,
-      "size": 169462,
-      "sha256": "0c565b4ca21b5de137b351374e605bdb21ac2eae72ebb42e4ded67d1460e8e13",
-      "url": "https://raw.githubusercontent.com/VATHANAVMM/vmservice/main/avt_suites/avt-widget-1.0.37.apk"
+      "versionName": "1.0.38",
+      "versionCode": 39,
+      "size": 169447,
+      "sha256": "74cd9eb95bf67af90b0319c30e8c1083342a934a4a6f2a2f8d08b2289d66a6f5",
+      "url": "https://raw.githubusercontent.com/VATHANAVMM/vmservice/main/avt_suites/avt-widget-1.0.38.apk"
     },
     {
       "package": "com.avt.launch",
