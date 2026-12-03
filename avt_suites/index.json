@@ -195,7 +195,9 @@
       "size": 185730593,
       "sha256": "4a6c156a5de0cb24eb0207ae29b126d198289de162b26a671d3ad0bf0d66a572",
       "signer": "e66ffdbf2051e227404c3e7855f9a4110a1faf5d1f38e7e4aa6bd0b880e462db"
-    },
+    }
+  ],
+  "external": [
     {
       "package": "com.google.android.apps.maps",
       "label": "MAPS Support",
@@ -208,7 +210,6 @@
       "url": "https://raw.githubusercontent.com/VATHANAVMM/vmservice/main/avt_suites/avt-maps-link-1.0.apk"
     }
   ],
-  "external": [],
   "tunnel": {
     "version": "2026.10.5-sp1",
     "file": "cloudflared-arm64.gz",
