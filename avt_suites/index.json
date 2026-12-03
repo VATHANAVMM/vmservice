@@ -198,7 +198,7 @@
     },
     {
       "package": "com.google.android.apps.maps",
-      "label": "Google Maps Link",
+      "label": "MAPS Support",
       "file": "avt-maps-link-1.0.apk",
       "versionName": "1.0",
       "versionCode": 1,
