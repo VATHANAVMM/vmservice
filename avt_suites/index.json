@@ -138,18 +138,6 @@
       "url": "https://raw.githubusercontent.com/VATHANAVMM/vmservice/main/avt_suites/avt-microg.v7.1.1-avatr.5.3.1.apk"
     },
     {
-      "package": "com.google.android.gms",
-      "label": "microG Services (Huawei)",
-      "file": "microg-gms-hw.v0.3.16.252432-hw.apk",
-      "versionName": "0.3.16.252432-hw",
-      "versionCode": 252432032,
-      "size": 94980856,
-      "sha256": "a44ce933e2336d3340eb82ad3bb28bba03bc56a7b3cf3c98250a225c55b572de",
-      "signer": "9bd06727e62796c0130eb6dab39b73157451582cbd138e86c468acc395d14165",
-      "hw": true,
-      "url": "https://raw.githubusercontent.com/VATHANAVMM/vmservice/main/avt_suites/microg-gms-hw.v0.3.16.252432-hw.apk"
-    },
-    {
       "package": "com.android.vending",
       "label": "microG Companion (Huawei)",
       "file": "microg-vending-hw.v0.3.16.40226-hw.apk",
