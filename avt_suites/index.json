@@ -5,13 +5,13 @@
   "apps": [
     {
       "package": "com.avt.kit",
-      "file": "avt-kit.v2.6.5.428.apk",
+      "file": "avt-kit.v2.6.6.429.apk",
       "label": "AVT Kit",
-      "versionName": "2.6.5",
-      "versionCode": 428,
-      "size": 19549250,
-      "sha256": "97b153c6c46b3d92d8eea2c44dd1b79430ad0735a8d165ab1722f709c9f95b55",
-      "url": "https://raw.githubusercontent.com/VATHANAVMM/vmservice/main/avt_suites/avt-kit.v2.6.5.428.apk"
+      "versionName": "2.6.6",
+      "versionCode": 429,
+      "size": 19426370,
+      "sha256": "4edf92d1a3f9687e7713b3a00cb6799d12e74dfe5179bb2b07c7f55a526dd1b9",
+      "url": "https://raw.githubusercontent.com/VATHANAVMM/vmservice/main/avt_suites/avt-kit.v2.6.6.429.apk"
     },
     {
       "package": "com.avt.runner",
