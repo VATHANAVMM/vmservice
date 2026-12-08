@@ -25,13 +25,13 @@
     },
     {
       "package": "com.avt.display",
-      "file": "avatr-display-3.9.apk",
+      "file": "avt-display-3.9.1.apk",
       "label": "AVATR Display",
-      "versionName": "3.9",
-      "versionCode": 30,
-      "size": 7002590,
-      "sha256": "32e1bddf7d0367b96fe56fcf46f596a90730374f184166900ceae4260d454f71",
-      "url": "https://raw.githubusercontent.com/VATHANAVMM/vmservice/main/avt_suites/avatr-display-3.9.apk"
+      "versionName": "3.9.1",
+      "versionCode": 31,
+      "size": 7686770,
+      "sha256": "4bbaf0d6549c769dfb13cb77722b8e1a81934ef1011e9609449bbd35f97f194d",
+      "url": "https://raw.githubusercontent.com/VATHANAVMM/vmservice/main/avt_suites/avt-display-3.9.1.apk"
     },
     {
       "package": "com.avt.map",
