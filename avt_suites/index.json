@@ -165,12 +165,12 @@
     {
       "package": "app.morphe.android.youtube",
       "label": "YouTube",
-      "file": "morphe-youtube-avt.v21.16.256.apk",
-      "url": "https://github.com/VATHANAVMM/vmservice/releases/download/apps/morphe-youtube-avt.v21.16.256.apk",
+      "file": "morphe-youtube-avt.v21.16.256-v2.apk",
+      "url": "https://github.com/VATHANAVMM/vmservice/releases/download/apps/morphe-youtube-avt.v21.16.256-v2.apk",
       "versionName": "21.16.256",
-      "versionCode": 1561068412,
-      "size": 129585985,
-      "sha256": "c673bd73b25707413213660c22f73ecc6901cbd5f9da4a6577e5acb4c12c0ca5",
+      "versionCode": 1561068413,
+      "size": 127874171,
+      "sha256": "7b90b3545da5f8ce1f4a12a4f48f4af7f836cda289cccb0176c28c609ffa66c0",
       "signer": "e66ffdbf2051e227404c3e7855f9a4110a1faf5d1f38e7e4aa6bd0b880e462db"
     },
     {
