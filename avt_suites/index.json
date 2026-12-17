@@ -35,13 +35,13 @@
     },
     {
       "package": "com.avt.map",
-      "file": "avt-map-2.0.45.apk",
+      "file": "avt-map-2.0.57.apk",
       "label": "AVT Map",
-      "versionName": "2.0.45",
-      "versionCode": 132,
-      "size": 1682376,
-      "sha256": "935193ac3cc4bceb6ce5daf23d048d4b532b62e36ce3044d629c605208f22a70",
-      "url": "https://raw.githubusercontent.com/VATHANAVMM/vmservice/main/avt_suites/avt-map-2.0.45.apk"
+      "versionName": "2.0.57",
+      "versionCode": 144,
+      "size": 1690627,
+      "sha256": "5295267ae6549df66b470a95682a0bf3964c59f1915a4f8c1db0267eab6da997",
+      "url": "https://raw.githubusercontent.com/VATHANAVMM/vmservice/main/avt_suites/avt-map-2.0.57.apk"
     },
     {
       "package": "com.avt.cast",
